@@ -7,4 +7,4 @@
 - Each repository should have a branch structure as follows:
  - **Master**: stable version that can be accessed publicly
  - **Beta**: functional branch that serves as a place for merging development branches prior to merger with **Master**
- - *development*: can be named for a person or a task 
+ - *development branches*: can be named for a person or a task 
