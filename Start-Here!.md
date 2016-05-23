@@ -1,12 +1,11 @@
 *The Big Picture*
 
-- The over-arching goal is to facilitate the collection and use of
-  data provenance in science
-- Supporting this larger goal there are many smaller goals and
-  inter-related projects with various life-spans (months, years
-  decades) and will be developed by many people
-- Communication, documentation and versioning help to create well
-  crafted, long-lasting software
+The over-arching goal of the End-to-End-Proveneance project is to
+facilitate the collection and use of data provenance in
+science. Supporting this larger goal there are many smaller goals and
+inter-related projects with various life-spans (months, years decades)
+and will be developed by many people. Communication, documentation and
+versioning help to create well crafted, long-lasting software.
 
 *Tools*
 
