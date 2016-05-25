@@ -57,3 +57,5 @@ versioning help to create well crafted, long-lasting software.
 Check out the following guide to learn how to do all of this in more detail: https://guides.github.com
 
 For quick reference, check out this cheat sheet: http://byte.kde.org/~zrusin/git/git-cheat-sheet-large.png
+
+Also read this to learn more about writing good commits: http://chris.beams.io/posts/git-commit/
