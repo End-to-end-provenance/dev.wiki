@@ -1,6 +1,6 @@
 *The Big Picture*
 
-The over-arching goal of the End-to-End-Proveneance project is to
+The over-arching goal of the End-to-End-Provenance project is to
 facilitate the collection and use of data provenance in
 science. Supporting this larger goal there are many smaller goals and
 inter-related projects with various life-spans (months, years decades)
@@ -9,7 +9,7 @@ versioning help to create well crafted, long-lasting software.
 
 *Tools*
 
-- Git, a vesion control system originally developed to help write
+- Git, a version control system originally developed to help write
   Linux, tracks the differences in software files as they are written.
 - Github provides a centralized server and web interface toolbox to
   help coders collaborate.
