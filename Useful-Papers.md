@@ -65,3 +65,69 @@ we show that in most cases, the work is minimal,
 and the resulting system solves several problems that
 plague more constrained provenance collection systems.
 
+**[Devin Pohly et al. Hi-Fi: Collecting High-Fidelity Whole-System Provenance](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.637.2108&rep=rep1&type=pdf)**
+Data provenance—a record of the origin and evolution of data in
+a system—is a useful tool for forensic analysis. However, existing
+provenance collection mechanisms fail to achieve sufficient breadth
+or fidelity to provide a holistic view of a system’s operation over
+time. We present Hi-Fi, a kernel-level provenance system which
+leverages the Linux Security Modules framework to collect high-
+fidelity whole-system provenance. We demonstrate that Hi-Fi is
+able to record a variety of malicious behavior within a compromised
+system. In addition, our benchmarks show the collection
+overhead from Hi-Fi to be less than 1% for most system calls and
+3% in a representative workload, while simultaneously generating
+a system measurement that fully reflects system evolution. In this
+way, we show that we can collect broad, high-fidelity provenance
+data which is capable of supporting detailed forensic analysis.
+
+**[Adam Bates et al. Trustworthy Whole-System Provenance for the Linux Kernel](https://www.usenix.org/system/files/conference/usenixsecurity15/sec15-paper-bates.pdf)**
+In a provenance-aware system, mechanisms gather
+and report metadata that describes the history of each object
+being processed on the system, allowing users to understand
+how data objects came to exist in their present
+state. However, while past work has demonstrated the
+usefulness of provenance, less attention has been given
+to securing provenance-aware systems. Provenance itself
+is a ripe attack vector, and its authenticity and integrity
+must be guaranteed before it can be put to use.
+We present Linux Provenance Modules (LPM),
+the first general framework for the development of
+provenance-aware systems. We demonstrate that LPM
+creates a trusted provenance-aware execution environment,
+collecting complete whole-system provenance
+while imposing as little as 2.7% performance overhead
+on normal system operation. LPM introduces new mechanisms
+for secure provenance layering and authenticated
+communication between provenance-aware hosts, and
+also interoperates with existing mechanisms to provide
+strong security assurances. To demonstrate the potential
+uses of LPM, we design a Provenance-Based Data
+Loss Prevention (PB-DLP) system. We implement PBDLP
+as a file transfer application that blocks the transmission
+of files derived from sensitive ancestors while
+imposing just tens of milliseconds overhead. LPM is the
+first step towards widespread deployment of trustworthy
+provenance-aware applications.
+
+**[Thomas Pasquier et al. Information Flow Audit for PaaS clouds](http://www.cl.cam.ac.uk/research/srg/opera/publications/papers/2016-IC2Eclaw.pdf)**.
+With the rapid increase in uptake of cloud services,
+issues of data management are becoming increasingly prominent.
+There is a clear, outstanding need for the ability for specified
+policy to control and track data as it flows throughout cloud
+infrastructure, to ensure that those responsible for data are
+meeting their obligations.
+This paper introduces Information Flow Audit, an approach
+for tracking information flows within cloud infrastructure. This
+builds upon CamFlow (Cambridge Flow Control Architecture), a
+prototype implementation of our model for data-centric security
+in PaaS clouds. CamFlow enforces Information Flow Control
+policy both intra-machine at the kernel-level, and inter-machine,
+on message exchange. Here we demonstrate how CamFlow can
+be extended to provide data-centric audit logs akin to provenance
+metadata in a format in which analyses can easily be automated
+through the use of standard graph processing tools. This allows
+detailed understanding of the overall system. Combining a continuously
+enforced data-centric security mechanism with meaningful
+audit empowers tenants and providers to both meet and
+demonstrate compliance with their data management obligations.
