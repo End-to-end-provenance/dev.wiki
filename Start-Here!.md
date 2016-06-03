@@ -49,11 +49,14 @@ versioning help to create well crafted, long-lasting software.
 To make changes to a repository:
 1. Take a look at the issues and milestone (aka. project goals) and
    either get assigned to an issue or create a new one. 
+
 2. Create and/or switch to the right branch you want to work on.
+
 3. Do your work. This is completely independent of git and you will
    need to save changes you've made to your files in your repository. 
    You should be committing these changes frequently in your branch, 
    for example, for each incremental step that works.
+
 4. If you are changing RDataTracker and you have added a new feature 
    that does not have an existing test case, you should add a test case
    to the regression test suite.
