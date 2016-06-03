@@ -93,7 +93,7 @@ the team:
  
 8. Once you've finished working on your issue, close it and celebrate!
 
-* Merging beta into master *
+*Merging beta into master*
 - Each project will have a single designated person who can merge
   changes into master.  They are:
 
@@ -102,7 +102,7 @@ DDG Explorer - Barb
 Provenance Map Orbiter - 
 Core Provenance Library -
 
-* Open questions *
+*Open questions*
 - When should we push to master?
 - When do we update version numbers?  How are version numbers structured?
 
