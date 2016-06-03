@@ -47,6 +47,7 @@ versioning help to create well crafted, long-lasting software.
    this once per repository.
 
 To make changes to a repository:
+
 1. Take a look at the issues and milestone (aka. project goals) and
    either get assigned to an issue or create a new one. 
 
@@ -69,6 +70,7 @@ To make changes to a repository:
 
 When you believe that the code is ready to be shared with the rest of
 the team:
+
 5. If working on RDataTracker, run the regression tests.  If they 
    do not work, fix your code.  **Do not proceed past this point 
    until the regression tests pass.**
