@@ -131,3 +131,15 @@ detailed understanding of the overall system. Combining a continuously
 enforced data-centric security mechanism with meaningful
 audit empowers tenants and providers to both meet and
 demonstrate compliance with their data management obligations.
+
+**[Peng Chen et al. Analysis of Memory Constrained Live Provenance](https://scholarworks.iu.edu/dspace/bitstream/handle/2022/20809/streamProv.pdf)**
+We conjecture that meaningful analysis of large-scale provenance
+can be preserved by analyzing provenance data in limited memory
+while the data is still in motion; that the provenance needs not be fully
+resident before analysis can occur. As a proof of concept, this paper de-
+fines a stream model for reasoning about provenance data in motion for
+Big Data provenance. We propose a novel streaming algorithm for the
+backward provenance query, and apply it to the live provenance captured
+from agent-based simulations. The performance test demonstrates high
+throughput, low latency and good scalability, in a distributed stream
+processing framework built on Apache Kafka and Spark Streaming.
