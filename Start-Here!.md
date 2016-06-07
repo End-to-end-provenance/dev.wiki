@@ -100,10 +100,10 @@ the team:
 - Each project will have a single designated person who can merge
   changes into master.  They are:
 
-RDataTracker - Emery
-DDG Explorer - Barb
-Provenance Map Orbiter - 
-Core Provenance Library -
+- RDataTracker - Emery
+- DDG Explorer - Barb
+- Provenance Map Orbiter - 
+- Core Provenance Library -
 
 *Open questions*
 - When should we push to master?
