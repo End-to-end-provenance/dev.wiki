@@ -72,7 +72,7 @@ When you believe that the code is ready to be shared with the rest of
 the team:
 
 5. If working on RDataTracker, run the regression tests.  **Be sure to 
-   run install your version of RDataTracker so that R finds when loaded
+   install your version of RDataTracker so that R finds it when loaded
    as a library.**  The easiest way to do this is by running "ant install".
   
    If the regression tests do not work, fix your code.  **Do not proceed 
