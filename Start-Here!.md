@@ -71,9 +71,12 @@ To make changes to a repository:
 When you believe that the code is ready to be shared with the rest of
 the team:
 
-5. If working on RDataTracker, run the regression tests.  If they 
-   do not work, fix your code.  **Do not proceed past this point 
-   until the regression tests pass.**
+5. If working on RDataTracker, run the regression tests.  **Be sure to 
+   run install your version of RDataTracker so that R finds when loaded
+   as a library.**  The easiest way to do this is by running "ant install".
+  
+   If the regression tests do not work, fix your code.  **Do not proceed 
+   past this point until the regression tests pass.**
 
 6. Have another developer review your code.  If they identify problems,
    fix them and run the regression tests again (no matter how small the
