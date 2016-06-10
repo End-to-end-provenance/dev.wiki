@@ -2,4 +2,4 @@
 
 [Creating issues](https://guides.github.com/features/issues/)
 
-[[Code Checks]]
+[[Code review]]
