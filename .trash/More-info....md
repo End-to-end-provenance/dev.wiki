@@ -1,2 +1,0 @@
-- [Data Provenance - Mt Holyoke](https://www.mtholyoke.edu/~blerner/DataProvenance/)
-- [RDataTracker - Harvard Forest](http://harvardforest.fas.harvard.edu:8080/exist/apps/datasets/showData.html?id=hf091)
