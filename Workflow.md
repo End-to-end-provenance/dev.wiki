@@ -11,13 +11,15 @@
 3. Make changes (additions/deletions).
 4. Regularly [commit changes](http://chris.beams.io/posts/git-commit/)
    and push them to the github server
-   ([more info on this here](https://help.github.com/articles/pushing-to-a-remote/)).
+   ([more info on this here](https://help.github.com/articles/pushing-to-a-remote/)). Also,
+   make sure you're taking
+   [breaks](https://people.fas.harvard.edu/~matthewklau/HHF_breaks.jpg)!
 5. If you need to, [merge](https://git-scm.com/docs/git-merge) changes
    from other branches.
 6. Use github's [issues](https://guides.github.com/features/issues/)
    system associated with the project to orient your efforts.
-7. Create tests that check that your code works the way that it's
-   supposed to. 
+7. Before submitting for [review](./Code-review.md), create tests that
+   check that your code works the way that it's supposed to.
 8. Once you've pushed the last of the changes that you want to make to
    github, create a
    [pull request](https://help.github.com/articles/using-pull-requests/). A

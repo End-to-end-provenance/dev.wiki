@@ -1,13 +1,41 @@
 # Papers motivating provenance collection from a science perspective
 
-**[A. M. Ellison. Repeatability and transparency in ecological research. Ecology, 91(9), September 2010.](http://harvardforest.fas.harvard.edu/sites/harvardforest.fas.harvard.edu/files/ellison-pubs/2010/ellison_2010_ecology.pdf)**  Great motivation of the HF data provenance work.  Includes specific examples of ecology results where the data analysis used led to different results.
+**[A. M. Ellison. Repeatability and transparency in ecological research. Ecology, 91(9), September 2010.](http://harvardforest.fas.harvard.edu/sites/harvardforest.fas.harvard.edu/files/ellison-pubs/2010/ellison_2010_ecology.pdf)**
+  Great motivation of the HF data provenance work.  Includes specific
+  examples of ecology results where the data analysis used led to
+  different results.
 
-**[S. Miles, P. Groth, M. Branco, and L. Moreau. The requirements of recording and using provenance in e-science experiments. Journal of Grid Computing, 2005](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.109.2708&rep=rep1&type=pdf)**. In e-Science experiments, it is vital to record the experimental process for later use such as in interpreting results, verifying that the correct process took place or tracing where data came from. The documentation of a process that led to some data is called the provenance of that data, and a provenance architecture is the software architecture for a system that will provide the necessary functionality to record, store and use provenance data. However, there has been little principled analysis of what is actually required of a provenance architecture, so it is impossible to determine the functionality they would ideally support. In this paper, we present use cases for a provenance architecture from current experiments in biology, chemistry, physics and computer science, and analyse the use cases to determine the technical requirements of a generic, application-independent architecture. We propose an architecture that meets these requirements and evaluate a preliminary implementation by attempting to realise one of the use cases.
+**[S. Miles, P. Groth, M. Branco, and L. Moreau. The requirements of recording and using provenance in e-science experiments. Journal of Grid Computing, 2005](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.109.2708&rep=rep1&type=pdf)**. In
+  e-Science experiments, it is vital to record the experimental
+  process for later use such as in interpreting results, verifying
+  that the correct process took place or tracing where data came
+  from. The documentation of a process that led to some data is called
+  the provenance of that data, and a provenance architecture is the
+  software architecture for a system that will provide the necessary
+  functionality to record, store and use provenance data. However,
+  there has been little principled analysis of what is actually
+  required of a provenance architecture, so it is impossible to
+  determine the functionality they would ideally support. In this
+  paper, we present use cases for a provenance architecture from
+  current experiments in biology, chemistry, physics and computer
+  science, and analyse the use cases to determine the technical
+  requirements of a generic, application-independent architecture. We
+  propose an architecture that meets these requirements and evaluate a
+  preliminary implementation by attempting to realise one of the use
+  cases.
 
 
 # Papers describing systems and tools similar to RDataTracker
 
-**[B. S. Lerner and E. R. Boose. Rdatatracker: Collecting provenance in an interactive scripting environment. In Proceedings of TaPP ’14, Cologne, Germany, June 2014](https://www.usenix.org/system/files/conference/tapp2014/tapp14_paper_lerner.pdf)**.  Scientific data provenance is often cited as a valuable tool for scientists to use to document their data collection and analysis processes, allowing improved understanding and sharing of data and results.  However, most software that supports data provenance requires scientists to adopt new technologies rather than adding these capabilities to technologies that scientists already use.  In this paper, we introduce RDataTracker, an R library that supports the collection of provenance data from  executed R scripts.
+**[B. S. Lerner and E. R. Boose. Rdatatracker: Collecting provenance in an interactive scripting environment. In Proceedings of TaPP ’14, Cologne, Germany, June 2014](https://www.usenix.org/system/files/conference/tapp2014/tapp14_paper_lerner.pdf)**.
+  Scientific data provenance is often cited as a valuable tool for
+  scientists to use to document their data collection and analysis
+  processes, allowing improved understanding and sharing of data and
+  results.  However, most software that supports data provenance
+  requires scientists to adopt new technologies rather than adding
+  these capabilities to technologies that scientists already use.  In
+  this paper, we introduce RDataTracker, an R library that supports
+  the collection of provenance data from executed R scripts.
 
 **[Elaine Angelino et al. StarFlow: A Script-Centric Data Analysis Environment](https://dash.harvard.edu/handle/1/4797264)**.
 This paper describes a Python-based system that is quite similar in spirit to RDataTracker. It uses a combination of static and dynamic analysis to track dependencies and do "auto-updating" of results, by determining what has changed that might affect the output.

@@ -2,7 +2,7 @@ These are the main tools that we use in our general [[Workflow]]:
 
 **Github**
 
-[Github](https://github.com/) hosts git repositories on their servers
+[Github](https://github.com/) hosts [[Git]] repositories on their servers
 and provides a web-based interface to access them and manage
 projects. Our team uses it as the centralized place for team members
 to share code and to manage most of the software projects and related
