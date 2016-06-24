@@ -2,12 +2,11 @@
 
 Our team is spread across three labs at Harvard Computer Science
 Department, Harvard Forest and Mount Holyoke College Department of
-Computer Science. 
+Computer Science. If you aren't associated with any of our primary
+team institutions, please take a look at our our section for
+[[External-Contributions]]!
 
-If you aren't associated with any of our primary team institutions,
-please take a look at our our section for [[External-Contributions]]!
-
-*Overview*
+For members of our institutional team:
 
 - Take a look at our
   [projects](http://end-to-end-provenance.github.io/) page and get an

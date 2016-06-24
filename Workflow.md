@@ -8,7 +8,12 @@
    [checkout](http://www.gitguys.com/topics/adding-and-removing-remote-branches/)
    the feature branch that you want to work following the git
    [branching strategy](http://nvie.com/posts/a-successful-git-branching-model/). 
-3. Make changes (additions/deletions).
+3. Make changes (additions/deletions). Coordinate with and get help
+   from team members through Github's
+   [issue system](https://guides.github.com/features/issues/) and via
+   [Slack](https://slack.com/). Also, check out
+   [Huboard](https://huboard.com/) for a nice interface to Issues and
+   Milestones.
 4. Regularly [commit changes](http://chris.beams.io/posts/git-commit/)
    and push them to the github server
    ([more info on this here](https://help.github.com/articles/pushing-to-a-remote/)). Also,
@@ -28,6 +33,10 @@
 9. Once the relevant features have accumulated, we'll roll out a new
    version by merging the *development* branch into *master*.
 10. Celebrate[!](https://www.youtube.com/watch?v=3GwjfUFyY6M)
+
+
+We typically coordinate via weekly all teams and daily project
+specific meetings so that we progress toward our project goals! 
 
 More info on the specific project mangagement tools be found on our
 [[Working-as-a-Team]] page.
