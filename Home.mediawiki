@@ -1,6 +1,13 @@
-Welcome to the dev wiki!
+The End-to-End-Provenance project produces tools to improve the
+ability of scientists to share data and analyses. The goal of our team
+is to make quantiative scientific endeavors reproducible, verifiable
+and authenticatable. To contribute to our open-source projects, please
+read on!
 
-[[Start Here!]]
+[[Projects]]
 
-[[Useful Papers]]
+[[Contributing]]
+
+[[Outreach]]
+
 
