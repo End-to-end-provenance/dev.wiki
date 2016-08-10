@@ -173,3 +173,23 @@ backward provenance query, and apply it to the live provenance captured
 from agent-based simulations. The performance test demonstrates high
 throughput, low latency and good scalability, in a distributed stream
 processing framework built on Apache Kafka and Spark Streaming.
+
+**[Akoush et al. HadoopProv: Towards Provenance As A First Class Citizen In MapReduce](https://www.cl.cam.ac.uk/~sa497/paper-tapp.pdf)**
+We introduce HadoopProv, a modified version of Hadoop
+that implements provenance capture and analysis in
+MapReduce jobs. It is designed to minimise provenance
+capture overheads by (i) treating provenance tracking in
+Map and Reduce phases separately, and (ii) deferring
+construction of the provenance graph to the query stage.
+Provenance graphs are later joined on matching intermediate
+keys of the Map and Reduce provenance files. In
+our prototype implementation, HadoopProv has an overhead
+below 10% on typical job runtime (<7% and <30%
+average temporal increase on Map and Reduce tasks respectively).
+Additionally, we demonstrate that provenance
+queries are serviceable in O(klog(n)), where n is the number
+of records per Map task and k is the set of Map tasks
+in which the key appears.
+
+**[Akoush et al. Recomputation-based data reliability for MapReduce using lineage](http://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-888.html)**
+Ensuring block-level reliability of MapReduce datasets is expensive due to the spatial overheads of replicating or erasure coding data. As the amount of data processed with MapReduce continues to increase, this cost will increase proportionally. In this paper we introduce Recomputation-Based Reliability in MapReduce (RMR), a system for mitigating the cost of maintaining reliable MapReduce datasets. RMR leverages record-level lineage of the relationships between input and output records in the job for the purposes of supporting block-level recovery. We show that collecting this lineage imposes low temporal overhead. We further show that the collected lineage is a fraction of the size of the output dataset for many MapReduce jobs. Finally, we show that lineage can be used to deterministically reproduce any block in the output. We quantitatively demonstrate that, by ensuring the reliability of the lineage rather than the output, we can achieve data reliability guarantees with a small storage requirement.
