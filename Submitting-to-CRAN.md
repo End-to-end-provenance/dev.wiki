@@ -43,7 +43,7 @@ Preferably, an ‘Authors@R’ would be used with ‘ctb’ roles for the author
 
 - As a general rule, neither data nor documentation should exceed 5MB (which covers several books). A CRAN package is not an appropriate way to distribute course notes, and authors will be asked to trim their documentation to a maximum of 5MB.
 
-- Where a large amount of data is required (even after compression), consideration should be given to a separate data-only package which can be updated only rarely (since older versions of packages are archived in perpetuity).
+- **Where a large amount of data is required (even after compression), consideration should be given to a separate data-only package which can be updated only rarely (since older versions of packages are archived in perpetuity).**
 
 - **Similar considerations apply to other forms of “data”, e.g., .jar files.**
 
