@@ -32,7 +32,7 @@
    changes into the *development* branch. 
 9. Once the relevant features have accumulated, we'll roll out a new
    version by merging the *development* branch into *master*.
-10. Celebrate[!](https://www.youtube.com/watch?v=3GwjfUFyY6M)
+10. Celebrate and then iterate[!](https://www.youtube.com/watch?v=3GwjfUFyY6M)
 
 
 We typically coordinate via weekly all teams and daily project
