@@ -38,10 +38,9 @@ sleep better and code more freely!
 communication. We use it to coordinate tasks, meetings and
 discussions. 
 
-**Huboard**
+**Project Overview**
 
-[Huboard](https://huboard.com/) is a web interface to Github that
+[Waffle.io](https://waffle.io) and [Huboard](https://huboard.com/) are web interfaces to Github that
 facilitates project task coordination using Github's milestone-issue
 system and a [Scrum](https://www.scrumalliance.org/why-scrum)-style
 approach. 
-
