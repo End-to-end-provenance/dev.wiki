@@ -1,6 +1,6 @@
 Before merging individual branches, get someone to review your code, focusing on the following questions:
 
-1. Does the code do what it’s intended?
+1. Does the code do what it’s intended to do?
 2. Does the code make assumptions that should be (and are not) documented?
 3. Does the code follow established coding standards?
 4. Is the code properly commented?
