@@ -3,7 +3,7 @@
    and [configured](https://help.github.com/articles/set-up-git/) on
    your computer.
 1. [Clone](https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository#Cloning-an-Existing-Repository)
-   the project repository that you're going to work on. Configure your 
+   the project repository that you're going to work on. 
 2. Either create or
    [checkout](http://www.gitguys.com/topics/adding-and-removing-remote-branches/)
    the feature branch that you want to work following the git
